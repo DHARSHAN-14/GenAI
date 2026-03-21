@@ -1,4 +1,4 @@
-# 🚀 GENAI Essentials Exercises
+#  GENAI Essentials Exercises
 
 This repository contains a series of beginner-friendly exercises to understand how Generative AI applications are built using:
 
@@ -10,7 +10,7 @@ This repository contains a series of beginner-friendly exercises to understand h
 
 ---
 
-## 📁 Exercises Overview
+##  Exercises Overview
 
 ### 🔹 Exercise 1: Basic LLM Call
 
